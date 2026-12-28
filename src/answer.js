@@ -81,6 +81,10 @@ export function getFastAnswer_(event) {
     return "稲村のヤフーニュースきた";
   }
 
+  if (text.includes("https://news.yahoo.co.jp/pickup/")) {
+    return "稲村のヤフーニュースきた";
+  }
+
   if (text.startsWith("/目標")) {
     const match = text.match(/^\/目標\s+(\d+)$/);
     if (!match || Number(match[1]) <= 0 ||
